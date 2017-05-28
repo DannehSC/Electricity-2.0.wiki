@@ -1,6 +1,6 @@
 This is the command list for Electricity 2.0!
 
-# Rank 0
+# Rank 0 (User)
 
 ### Beep:
 Description: Beeps the bot.
@@ -17,7 +17,7 @@ Server only: False
 Switches: None
 Arguments: None
 
-# Rank 1
+# Rank 1 (Mod)
 
 ### Kick:
 Description: Kicks a member.
