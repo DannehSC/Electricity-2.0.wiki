@@ -9,6 +9,13 @@ Rank: 0
 Switches: None
 Server only: False
 
+### Commands:
+Description: Grabs the list of commands.
+Commands: cmds,commands
+Rank: 0
+Switches: None
+Server only: False
+
 ### Ping:
 Description: Pings the bot.
 Commands: ping
