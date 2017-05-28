@@ -34,3 +34,9 @@ Rank: 1
 Server only: True
 Switches: /d
 Arguments: Member
+
+# Rank 2 (Admin)
+
+# Rank 3 (Server Owner)
+
+# Rank 4 (Bot Owner)
