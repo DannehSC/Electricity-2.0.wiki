@@ -2,28 +2,24 @@ This is the command list for Electricity 2.0!
 
 #Rank 0
 
-``
-Beep:
+> Beep:
 Description: Beeps the bot.
 Commands: beep
 Rank: 0
 Switches: None
 Server only: False
-``
-``
-Ping:
+
+> Ping:
 Description: Pings the bot.
 Commands: ping
 Rank: 0
 Server only: False
 Switches: None
 Arguments: None
-``
 
 #Rank 1
 
-``
-Kicks:
+> Kicks:
 Description: Kicks a member.
 (Switch D specifies how many days to delete a user's messages from.)
 Commands: kick,deport
@@ -31,4 +27,3 @@ Rank: 1
 Server only: True
 Switches: /d
 Arguments: Member
-``
