@@ -51,10 +51,23 @@ Server only: True
 
 Switches: /d
 
-Arguments: Member
+Arguments: Mention
 
 # Rank 2 (Admin)
 
 # Rank 3 (Server Owner)
 
 # Rank 4 (Bot Owner)
+
+### Load:
+Description: Loads code.
+
+Commands: load,eval
+
+Rank: 4
+
+Server only: False
+
+Switches: None
+
+Arguments: String/Text
