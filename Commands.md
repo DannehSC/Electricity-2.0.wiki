@@ -13,6 +13,17 @@ Switches: None
 
 Server only: False
 
+### Cat:
+Description: Gets a cat picture.
+
+Commands: cat,cpic,kitty
+
+Rank: 0
+
+Switches: None
+
+Server only: False
+
 ### Commands:
 Description: Grabs the list of commands.
 
@@ -36,6 +47,19 @@ Server only: False
 Switches: None
 
 Arguments: None
+
+### Urban:
+Description: Fetches definitions from UrbanDictionary.
+
+Commands: urban,urbdic
+
+Rank: 0
+
+Server only: False
+
+Switches: None
+
+Arguments: String/Text
 
 # Rank 1 (Mod)
 
