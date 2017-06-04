@@ -51,7 +51,7 @@ Arguments: None
 ### Urban:
 Description: Fetches definitions from UrbanDictionary.
 
-Commands: urban,urbdic
+Commands: urban
 
 Rank: 0
 
@@ -60,6 +60,21 @@ Server only: False
 Switches: None
 
 Arguments: String/Text
+
+### Verify:
+Description: Verifies a member.
+
+Commands: verify
+
+Rank: 0
+
+Server only: True
+
+Switches: None
+
+Arguments: None to get the code, and then provide the code. 
+
+Example: -verify *Code gets sent* -verify thisismycode
 
 # Rank 1 (Mod)
 
