@@ -94,7 +94,46 @@ Arguments: Mention
 
 # Rank 2 (Admin)
 
+### Ban:
+Description: Bans/unbans a user from the guild/server.
+
+Commands: ban,banish,youshallnotpass
+
+Rank: 2
+
+Server only: True
+
+Switches: /l (List), /u <id> (Unban)
+
+Arguments: User mention
+
 # Rank 3 (Server Owner)
+
+### Settings:
+Description: Settings.
+
+Commands: settings,set
+
+Rank: 3
+
+Server only: True
+
+Switches: Use the command with no arguments to see the switches.
+
+Arguments: See switches.
+
+### Settings List:
+Description: Settings for lists.
+
+Commands: lsettings,lset
+
+Rank: 3
+
+Server only: True
+
+Switches: Use the command with no arguments to see the switches.
+
+Arguments: See switches.
 
 # Rank 4 (Bot Owner)
 
