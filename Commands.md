@@ -1,20 +1,9 @@
 # Rank 0 (User)
 
-### Uptime
-Description: Returns the time the bot has been loaded.
+### Beep
+Description: Beeps the bot.
 
-Commands: uptime
-
-Rank: 0
-
-Switches:
-
-Server only: False
-
-### Ping
-Description: Pings the bot.
-
-Commands: ping
+Commands: beep
 
 Rank: 0
 
@@ -44,10 +33,10 @@ Switches:
 
 Server only: False
 
-### Beep
-Description: Beeps the bot.
+### LMGTFY
+Description: Let me google that for you
 
-Commands: beep
+Commands: lmgtfy
 
 Rank: 0
 
@@ -55,10 +44,21 @@ Switches:
 
 Server only: False
 
-### LMGTFY
-Description: Let me google that for you
+### Ping
+Description: Pings the bot.
 
-Commands: lmgtfy
+Commands: ping
+
+Rank: 0
+
+Switches:
+
+Server only: False
+
+### Uptime
+Description: Returns the time the bot has been loaded.
+
+Commands: uptime
 
 Rank: 0
 
@@ -91,17 +91,6 @@ Server only: True
 
 # Rank 1 (Moderator)
 
-### Mute
-Description: Mutes a member.
-
-Commands: mute,silence,shutupandtakemymoney
-
-Rank: 1
-
-Switches: /u Unmute /g Global mute/unmute /v Voice mute/unmute
-
-Server only: True
-
 ### Kick
 Description: Kicks a member.
 
@@ -110,6 +99,17 @@ Commands: kick,deport
 Rank: 1
 
 Switches: /d Days
+
+Server only: True
+
+### Mute
+Description: Mutes a member.
+
+Commands: mute,silence,shutupandtakemymoney
+
+Rank: 1
+
+Switches: /u Unmute /g Global mute/unmute /v Voice mute/unmute
 
 Server only: True
 
@@ -141,17 +141,6 @@ Server only: True
 
 # Rank 3 (Server Owner)
 
-### Settings
-Description: Sets the settings.
-
-Commands: settings,set
-
-Rank: 3
-
-Switches: /s Setting /v Value /d Description /l Settings list
-
-Server only: True
-
 ### List Settings
 Description: Settings for lists
 
@@ -163,13 +152,24 @@ Switches: /s Setting /a Add value /r Remove value /d Description
 
 Server only: True
 
+### Settings
+Description: Sets the settings.
+
+Commands: settings,set
+
+Rank: 3
+
+Switches: /s Setting /v Value /d Description /l Settings list
+
+Server only: True
+
 
 # Rank 4 (Bot Creator)
 
-### test
-Description: test
+### Load
+Description: Loads code.
 
-Commands: test
+Commands: load,eval,exec
 
 Rank: 4
 
@@ -177,10 +177,10 @@ Switches:
 
 Server only: False
 
-### Load
-Description: Loads code.
+### test
+Description: test
 
-Commands: load,eval,exec
+Commands: test
 
 Rank: 4
 
