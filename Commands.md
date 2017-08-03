@@ -73,7 +73,7 @@ Commands: urban
 
 Rank: 0
 
-Switches: /d Days
+Switches: /d Definition number
 
 Server only: False
 
