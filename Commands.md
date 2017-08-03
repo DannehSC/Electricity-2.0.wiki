@@ -1,27 +1,5 @@
 # Rank 0 (User)
 
-### Ping
-Description: Pings the bot.
-
-Commands: ping
-
-Rank: 0
-
-Switches:
-
-Server only: False
-
-### LMGTFY
-Description: Let me google that for you
-
-Commands: lmgtfy
-
-Rank: 0
-
-Switches:
-
-Server only: False
-
 ### Uptime
 Description: Returns the time the bot has been loaded.
 
@@ -33,16 +11,27 @@ Switches:
 
 Server only: False
 
-### Verify
-Description: Verifies yourself
+### Ping
+Description: Pings the bot.
 
-Commands: verify
+Commands: ping
 
 Rank: 0
 
 Switches:
 
-Server only: True
+Server only: False
+
+### Cat picture
+Description: Gets a cat picture
+
+Commands: cat,kitty,cpic
+
+Rank: 0
+
+Switches:
+
+Server only: False
 
 ### Commands
 Description: Grabs the list of commands.
@@ -66,10 +55,10 @@ Switches:
 
 Server only: False
 
-### Cat picture
-Description: Gets a cat picture
+### LMGTFY
+Description: Let me google that for you
 
-Commands: cat,kitty,cpic
+Commands: lmgtfy
 
 Rank: 0
 
@@ -88,17 +77,28 @@ Switches: /d Days
 
 Server only: False
 
+### Verify
+Description: Verifies yourself
+
+Commands: verify
+
+Rank: 0
+
+Switches:
+
+Server only: True
+
 
 # Rank 1 (Moderator)
 
-### Voice Kick
-Description: Kicks a member from voice.
+### Mute
+Description: Mutes a member.
 
-Commands: vkick,vdeport
+Commands: mute,silence,shutupandtakemymoney
 
 Rank: 1
 
-Switches:
+Switches: /u Unmute /g Global mute/unmute /v Voice mute/unmute
 
 Server only: True
 
@@ -109,14 +109,14 @@ Commands: kick,deport
 
 Rank: 1
 
-Switches:
+Switches: /d Days
 
 Server only: True
 
-### Mute
-Description: Mutes a member.
+### Voice Kick
+Description: Kicks a member from voice.
 
-Commands: mute,silence,shutupandtakemymoney
+Commands: vkick,vdeport
 
 Rank: 1
 
@@ -134,12 +134,23 @@ Commands: ban,banish,youshallnotpass
 
 Rank: 2
 
-Switches:
+Switches: /u Unban /l Ban list
 
 Server only: True
 
 
 # Rank 3 (Server Owner)
+
+### Settings
+Description: Sets the settings.
+
+Commands: settings,set
+
+Rank: 3
+
+Switches: /s Setting /v Value /d Description /l Settings list
+
+Server only: True
 
 ### List Settings
 Description: Settings for lists
@@ -148,28 +159,17 @@ Commands: lsettings,lset
 
 Rank: 3
 
-Switches:
-
-Server only: True
-
-### Settings
-Description: Sets the settings
-
-Commands: settings,set
-
-Rank: 3
-
-Switches:
+Switches: /s Setting /a Add value /r Remove value /d Description
 
 Server only: True
 
 
 # Rank 4 (Bot Creator)
 
-### Load
-Description: Loads code.
+### test
+Description: test
 
-Commands: load,eval,exec
+Commands: test
 
 Rank: 4
 
@@ -177,10 +177,10 @@ Switches:
 
 Server only: False
 
-### test
-Description: test
+### Load
+Description: Loads code.
 
-Commands: test
+Commands: load,eval,exec
 
 Rank: 4
 
