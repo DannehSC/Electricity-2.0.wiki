@@ -9,7 +9,7 @@ Rank: 0
 
 Switches:
 
-Server only: True
+Server only: False
 
 ### LMGTFY
 Description: Let me google that for you
@@ -20,7 +20,7 @@ Rank: 0
 
 Switches:
 
-Server only: True
+Server only: False
 
 ### Uptime
 Description: Returns the time the bot has been loaded.
@@ -31,7 +31,7 @@ Rank: 0
 
 Switches:
 
-Server only: True
+Server only: False
 
 ### Verify
 Description: Verifies yourself
@@ -42,7 +42,7 @@ Rank: 0
 
 Switches:
 
-Server only: False
+Server only: True
 
 ### Commands
 Description: Grabs the list of commands.
@@ -53,7 +53,7 @@ Rank: 0
 
 Switches:
 
-Server only: True
+Server only: False
 
 ### Beep
 Description: Beeps the bot.
@@ -64,7 +64,7 @@ Rank: 0
 
 Switches:
 
-Server only: True
+Server only: False
 
 ### Cat picture
 Description: Gets a cat picture
@@ -75,7 +75,7 @@ Rank: 0
 
 Switches:
 
-Server only: True
+Server only: False
 
 ### Urban
 Description: Fetches urban dictionary definitions.
@@ -86,7 +86,7 @@ Rank: 0
 
 Switches: /d Days
 
-Server only: True
+Server only: False
 
 
 # Rank 1 (Moderator)
@@ -100,7 +100,7 @@ Rank: 1
 
 Switches:
 
-Server only: False
+Server only: True
 
 ### Kick
 Description: Kicks a member.
@@ -111,7 +111,7 @@ Rank: 1
 
 Switches:
 
-Server only: False
+Server only: True
 
 ### Mute
 Description: Mutes a member.
@@ -122,7 +122,7 @@ Rank: 1
 
 Switches:
 
-Server only: False
+Server only: True
 
 
 # Rank 2 (Administrator)
@@ -136,7 +136,7 @@ Rank: 2
 
 Switches:
 
-Server only: False
+Server only: True
 
 
 # Rank 3 (Server Owner)
@@ -150,7 +150,7 @@ Rank: 3
 
 Switches:
 
-Server only: False
+Server only: True
 
 ### Settings
 Description: Sets the settings
@@ -161,7 +161,7 @@ Rank: 3
 
 Switches:
 
-Server only: False
+Server only: True
 
 
 # Rank 4 (Bot Creator)
@@ -175,7 +175,7 @@ Rank: 4
 
 Switches:
 
-Server only: True
+Server only: False
 
 ### test
 Description: test
@@ -186,4 +186,4 @@ Rank: 4
 
 Switches:
 
-Server only: True
+Server only: False
