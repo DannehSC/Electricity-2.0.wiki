@@ -1,151 +1,189 @@
-This is the command list for Electricity 2.0!
-
 # Rank 0 (User)
 
-### Beep:
-Description: Beeps the bot.
-
-Commands: beep
-
-Rank: 0
-
-Switches: None
-
-Server only: False
-
-### Cat:
-Description: Gets a cat picture.
-
-Commands: cat,cpic,kitty
-
-Rank: 0
-
-Switches: None
-
-Server only: False
-
-### Commands:
-Description: Grabs the list of commands.
-
-Commands: cmds,commands
-
-Rank: 0
-
-Switches: None
-
-Server only: False
-
-### Ping:
+### Ping
 Description: Pings the bot.
 
 Commands: ping
 
 Rank: 0
 
-Server only: False
+Switches:
 
-Switches: None
+Server only: True
 
-Arguments: None
+### LMGTFY
+Description: Let me google that for you
 
-### Urban:
-Description: Fetches definitions from UrbanDictionary.
-
-Commands: urban
+Commands: lmgtfy
 
 Rank: 0
 
-Server only: False
+Switches:
 
-Switches: None
+Server only: True
 
-Arguments: String/Text
+### Uptime
+Description: Returns the time the bot has been loaded.
 
-### Verify:
-Description: Verifies a member.
+Commands: uptime
+
+Rank: 0
+
+Switches:
+
+Server only: True
+
+### Verify
+Description: Verifies yourself
 
 Commands: verify
 
 Rank: 0
 
+Switches:
+
+Server only: False
+
+### Commands
+Description: Grabs the list of commands.
+
+Commands: cmds,commands
+
+Rank: 0
+
+Switches:
+
 Server only: True
 
-Switches: None
+### Beep
+Description: Beeps the bot.
 
-Arguments: None to get the code, and then provide the code. 
+Commands: beep
 
-Example: -verify *Code gets sent* -verify thisismycode
+Rank: 0
 
-# Rank 1 (Mod)
+Switches:
 
-### Kick:
+Server only: True
+
+### Cat picture
+Description: Gets a cat picture
+
+Commands: cat,kitty,cpic
+
+Rank: 0
+
+Switches:
+
+Server only: True
+
+### Urban
+Description: Fetches urban dictionary definitions.
+
+Commands: urban
+
+Rank: 0
+
+Switches: /d Days
+
+Server only: True
+
+
+# Rank 1 (Moderator)
+
+### Voice Kick
+Description: Kicks a member from voice.
+
+Commands: vkick,vdeport
+
+Rank: 1
+
+Switches:
+
+Server only: False
+
+### Kick
 Description: Kicks a member.
-(Switch D specifies how many days to delete a user's messages from.)
 
 Commands: kick,deport
 
 Rank: 1
 
-Server only: True
+Switches:
 
-Switches: /d
+Server only: False
 
-Arguments: Mention
+### Mute
+Description: Mutes a member.
 
-# Rank 2 (Admin)
+Commands: mute,silence,shutupandtakemymoney
 
-### Ban:
-Description: Bans/unbans a user from the guild/server.
+Rank: 1
+
+Switches:
+
+Server only: False
+
+
+# Rank 2 (Administrator)
+
+### Ban
+Description: Bans a member.
 
 Commands: ban,banish,youshallnotpass
 
 Rank: 2
 
-Server only: True
+Switches:
 
-Switches: /l (List), /u <id> (Unban)
+Server only: False
 
-Arguments: User mention
 
 # Rank 3 (Server Owner)
 
-### Settings:
-Description: Settings.
-
-Commands: settings,set
-
-Rank: 3
-
-Server only: True
-
-Switches: Use the command with no arguments to see the switches.
-
-Arguments: See switches.
-
-### Settings List:
-Description: Settings for lists.
+### List Settings
+Description: Settings for lists
 
 Commands: lsettings,lset
 
 Rank: 3
 
-Server only: True
-
-Switches: Use the command with no arguments to see the switches.
-
-Arguments: See switches.
-
-# Rank 4 (Bot Owner)
-
-### Load:
-Description: Loads code.
-
-Commands: load,eval
-
-Rank: 4
+Switches:
 
 Server only: False
 
-Switches: None
+### Settings
+Description: Sets the settings
 
-Arguments: String/Text
+Commands: settings,set
+
+Rank: 3
+
+Switches:
+
+Server only: False
+
+
+# Rank 4 (Bot Creator)
+
+### Load
+Description: Loads code.
+
+Commands: load,eval,exec
+
+Rank: 4
+
+Switches:
+
+Server only: True
+
+### test
+Description: test
+
+Commands: test
+
+Rank: 4
+
+Switches:
+
+Server only: True
