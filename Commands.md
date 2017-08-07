@@ -11,6 +11,17 @@ Switches:
 
 Server only: False
 
+### Bot invite
+Description: Sends you the bot invite links.
+
+Commands: botinv
+
+Rank: 0
+
+Switches:
+
+Server only: False
+
 ### Cat picture
 Description: Gets a cat picture
 
@@ -33,10 +44,32 @@ Switches:
 
 Server only: False
 
+### Guild info
+Description: Fetches info about the guild
+
+Commands: ginfo
+
+Rank: 0
+
+Switches:
+
+Server only: True
+
 ### LMGTFY
 Description: Let me google that for you
 
 Commands: lmgtfy
+
+Rank: 0
+
+Switches:
+
+Server only: False
+
+### Nerdy info
+Description: Info for nerds.
+
+Commands: ninfo
 
 Rank: 0
 
@@ -141,6 +174,17 @@ Server only: True
 
 # Rank 3 (Server Owner)
 
+### Ignore
+Description: Ignores texts in a channel.
+
+Commands: ignore
+
+Rank: 3
+
+Switches:
+
+Server only: True
+
 ### List Settings
 Description: Settings for lists
 
@@ -160,6 +204,17 @@ Commands: settings,set
 Rank: 3
 
 Switches: /s Setting /v Value /d Description /l Settings list
+
+Server only: True
+
+### Unignore
+Description: Unignores texts in a channel.
+
+Commands: unignore
+
+Rank: 3
+
+Switches:
 
 Server only: True
 
