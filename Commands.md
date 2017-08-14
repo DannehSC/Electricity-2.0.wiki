@@ -1,5 +1,16 @@
 # Rank 0 (User)
 
+### About
+Description: Reads you info about the bot.
+
+Commands: about
+
+Rank: 0
+
+Switches: None
+
+Server only: False
+
 ### Beep
 Description: Beeps the bot.
 
@@ -7,7 +18,7 @@ Commands: beep
 
 Rank: 0
 
-Switches:
+Switches: None
 
 Server only: False
 
@@ -18,7 +29,7 @@ Commands: botinv
 
 Rank: 0
 
-Switches:
+Switches: None
 
 Server only: False
 
@@ -29,7 +40,7 @@ Commands: cat,kitty,cpic
 
 Rank: 0
 
-Switches:
+Switches: None
 
 Server only: False
 
@@ -40,7 +51,7 @@ Commands: cmds,commands
 
 Rank: 0
 
-Switches:
+Switches: None
 
 Server only: False
 
@@ -51,7 +62,7 @@ Commands: ginfo
 
 Rank: 0
 
-Switches:
+Switches: None
 
 Server only: True
 
@@ -62,7 +73,7 @@ Commands: lmgtfy
 
 Rank: 0
 
-Switches:
+Switches: None
 
 Server only: False
 
@@ -73,7 +84,7 @@ Commands: ninfo
 
 Rank: 0
 
-Switches:
+Switches: None
 
 Server only: False
 
@@ -84,7 +95,7 @@ Commands: ping
 
 Rank: 0
 
-Switches:
+Switches: None
 
 Server only: False
 
@@ -95,7 +106,7 @@ Commands: uptime
 
 Rank: 0
 
-Switches:
+Switches: None
 
 Server only: False
 
@@ -117,7 +128,18 @@ Commands: verify
 
 Rank: 0
 
-Switches:
+Switches: None
+
+Server only: True
+
+### Vote
+Description: Vote handler command
+
+Commands: vote,stuffballotbox
+
+Rank: 0
+
+Switches: None
 
 Server only: True
 
@@ -153,7 +175,7 @@ Commands: vkick,vdeport
 
 Rank: 1
 
-Switches:
+Switches: None
 
 Server only: True
 
@@ -181,7 +203,7 @@ Commands: ignore
 
 Rank: 3
 
-Switches:
+Switches: None
 
 Server only: True
 
@@ -214,7 +236,7 @@ Commands: unignore
 
 Rank: 3
 
-Switches:
+Switches: None
 
 Server only: True
 
@@ -228,7 +250,7 @@ Commands: load,eval,exec
 
 Rank: 4
 
-Switches:
+Switches: None
 
 Server only: False
 
@@ -239,6 +261,6 @@ Commands: test
 
 Rank: 4
 
-Switches:
+Switches: None
 
 Server only: False
