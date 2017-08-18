@@ -33,6 +33,17 @@ Switches: None
 
 Server only: False
 
+### Calculate
+Description: Calculates math.
+
+Commands: calc,calculate
+
+Rank: 0
+
+Switches: None
+
+Server only: False
+
 ### Cat picture
 Description: Gets a cat picture
 
@@ -133,13 +144,13 @@ Switches: None
 Server only: True
 
 ### Vote
-Description: Vote handler command
+Description: Vote handler command.
 
 Commands: vote,stuffballotbox
 
 Rank: 0
 
-Switches: None
+Switches: /start Starts vote /add Add vote to <option> /h Help /stop Stops vote
 
 Server only: True
 
