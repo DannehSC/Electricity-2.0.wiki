@@ -11,10 +11,32 @@ Switches: None
 
 Server only: False
 
+### Base64
+Description: Encodes your message with base64
+
+Commands: b64
+
+Rank: 0
+
+Switches: None
+
+Server only: False
+
 ### Beep
 Description: Beeps the bot.
 
 Commands: beep
+
+Rank: 0
+
+Switches: None
+
+Server only: False
+
+### Bot Info
+Description: Fetches info about the bot!
+
+Commands: binfo
 
 Rank: 0
 
@@ -66,10 +88,65 @@ Switches: None
 
 Server only: False
 
+### Destroy
+Description: Destroys your message.
+
+Commands: destroy
+
+Rank: 0
+
+Switches: /ct Custom text
+
+Server only: False
+
+### Dog picture
+Description: Gets a dog picture
+
+Commands: dog,bork,dpic
+
+Rank: 0
+
+Switches: None
+
+Server only: False
+
 ### Guild info
 Description: Fetches info about the guild
 
 Commands: ginfo
+
+Rank: 0
+
+Switches: None
+
+Server only: True
+
+### Join
+Description: Sends a link to join the official Electricity guild!
+
+Commands: join
+
+Rank: 0
+
+Switches: None
+
+Server only: False
+
+### Join2
+Description: Sends a raw link to join the official Electricity guild!
+
+Commands: join2
+
+Rank: 0
+
+Switches: None
+
+Server only: False
+
+### Kill
+Description: Kills a person with a super zapper!
+
+Commands: kill,die,youaredeadtome,getrekt
 
 Rank: 0
 
@@ -132,6 +209,17 @@ Switches: /d Definition number
 
 Server only: False
 
+### User Info
+Description: Fetches info about a user
+
+Commands: uinfo
+
+Rank: 0
+
+Switches: None
+
+Server only: True
+
 ### Verify
 Description: Verifies yourself
 
@@ -164,7 +252,7 @@ Commands: kick,deport
 
 Rank: 1
 
-Switches: /d Days
+Switches: /r Reason
 
 Server only: True
 
@@ -175,7 +263,7 @@ Commands: mute,silence,shutupandtakemymoney
 
 Rank: 1
 
-Switches: /u Unmute /g Global mute/unmute /v Voice mute/unmute
+Switches: /u Unmute /g Global mute/unmute /v Voice mute/unmute /t Time
 
 Server only: True
 
@@ -200,7 +288,7 @@ Commands: ban,banish,youshallnotpass
 
 Rank: 2
 
-Switches: /u Unban /l Ban list
+Switches: /r Reason /u Unban /l Ban list
 
 Server only: True
 
@@ -258,6 +346,17 @@ Server only: True
 Description: Loads code.
 
 Commands: load,eval,exec
+
+Rank: 4
+
+Switches: None
+
+Server only: False
+
+### restart
+Description: restart
+
+Commands: restart
 
 Rank: 4
 
