@@ -77,6 +77,17 @@ Switches: None
 
 Server only: False
 
+### Coin flip!
+Description: Flips a coin!
+
+Commands: cflip,coinflip,flippy
+
+Rank: 0
+
+Switches: None
+
+Server only: False
+
 ### Commands
 Description: Grabs the list of commands.
 
@@ -143,6 +154,17 @@ Switches: None
 
 Server only: False
 
+### Joke
+Description: Gets a joke
+
+Commands: joke,joker,batmansparents,dadjoke
+
+Rank: 0
+
+Switches: None
+
+Server only: False
+
 ### Kill
 Description: Kills a person with a super zapper!
 
@@ -180,6 +202,28 @@ Server only: False
 Description: Pings the bot.
 
 Commands: ping
+
+Rank: 0
+
+Switches: None
+
+Server only: False
+
+### Remind
+Description: Remind you of <message>
+
+Commands: remind,tellmelater,remindmelater
+
+Rank: 0
+
+Switches: /t Time (REQUIRED)
+
+Server only: True
+
+### Roll the dice
+Description: Dice!
+
+Commands: rtdice,dice,roll
 
 Rank: 0
 
@@ -374,3 +418,4 @@ Rank: 4
 Switches: None
 
 Server only: False
+
